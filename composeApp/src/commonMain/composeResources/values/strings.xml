@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="search_hint">Buscar...</string>
+    <string name="close_hint">Limpar pesquisa</string>
+    <string name="search_results">Resultados da busca</string>
+    <string name="favorites">Favoritos</string>
+    <string name="no_search_results">Oops, não há livros para sua busca.</string>
+    <string name="no_favorite_books">Sem livros favoritos :(</string>
+    <string name="book_cover">Livro cover</string>
+    <string name="rating">Avaliações</string>
+    <string name="pages">Páginas</string>
+    <string name="languages">Línguas</string>
+    <string name="synopsis">Sinopse</string>
+    <string name="go_back">Voltar</string>
+    <string name="mark_as_favorite">Marcar como favorito</string>
+    <string name="remove_from_favorites">Remover dos favoritos</string>
+    <string name="description_unavailable">Descrição não disponível</string>
+    <string name="error_disk_full">Oops, parece que o disco está cheio</string>
+    <string name="error_unknown">Oops, xii deu ruim</string>
+    <string name="error_request_timeout">Tempo de resposta estourou.</string>
+    <string name="error_no_internet">Não foi possível encontrar o servidor, tente novamente mais tarde.</string>
+    <string name="error_too_many_requests">Sua quota de requisições foi excedida.</string>
+    <string name="error_serialization">Não foi possível processar a resposta do servidor.</string>
+</resources>
