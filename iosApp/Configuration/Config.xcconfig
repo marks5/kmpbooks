@@ -1,4 +1,4 @@
-TEAM_ID=
+TEAM_ID=Gabriel Marques
 
 PRODUCT_NAME=CMPBookpedia
 PRODUCT_BUNDLE_IDENTIFIER=com.example.cmpBookpedia.CMPBookpedia$(TEAM_ID)
